@@ -87,4 +87,4 @@ Edit `Scripts/config.lua`:
 
 ## License
 
-MIT — see `LICENSE`.
+No License.
